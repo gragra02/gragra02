@@ -4,7 +4,7 @@
 
 Tenho experiência em suporte a aplicações corporativas, análise de incidentes e investigação de causa raiz. Sou pós-graduada em Engenharia de Dados, tecnóloga em Produção Multimídia Bilíngue pelo IFSC e estudante de Análise e Desenvolvimento de Sistemas.
 
-Gosto de entender como as coisas funcionam, identificar padrões e buscar soluções. Atualmente, também estou ampliando meus conhecimentos em **Segurança da Informação**.
+Gosto de entender como as coisas funcionam, identificar padrões e buscar soluções — e de usar a tecnologia para resolver problemas reais, com impacto na vida das pessoas. Atualmente, também estou ampliando meus conhecimentos em **Segurança da Informação**.
 
 ---
 
@@ -25,11 +25,11 @@ Minha trajetória não foi uma linha reta. Cada experiência me trouxe uma persp
 
 **Dados e desenvolvimento**
 
-`Python` · `Pandas` · `NumPy` · `SQL` · `SQL Server` · `Jupyter Notebook` · `Streamlit` · `Plotly`
+`Python` · `Pandas` · `NumPy` · `SQL` · `SQL Server` · `PostgreSQL` · `Jupyter Notebook` · `Streamlit` · `Plotly`
 
 **Backend e aplicações**
 
-`Java` · `Spring Boot` · `TypeScript` · `Node.js` · `Express` · `MongoDB` · `Django`
+`Java` · `Spring Boot` · `TypeScript` · `JavaScript` · `Node.js` · `Express` · `MongoDB` · `Django` · `React` · `Vite` · `Supabase`
 
 **Suporte e análise de problemas**
 
@@ -42,6 +42,32 @@ Minha trajetória não foi uma linha reta. Cada experiência me trouxe uma persp
 ---
 
 ## 🚀 Projetos em destaque
+
+### 💜 AssedioAki — tecnologia contra a violência contra a mulher
+
+**[assedioaki.com.br](https://assedioaki.com.br/)**
+
+O **AssedioAki** é o meu projeto de TCC em Análise e Desenvolvimento de Sistemas, desenvolvido com Josué Monteiro de Sousa e apresentado em 2026. É uma plataforma para **denúncias anônimas de violência e assédio contra a mulher**, pensada para acolher quem denuncia e ajudar outras mulheres a se protegerem.
+
+**Do lado social:**
+
+- A denúncia pode ser feita **sem cadastro**, para não criar barreiras para quem precisa de ajuda.
+- Os relatos aparecem em um **mapa de calor**, que mostra onde os casos acontecem e ajuda a identificar regiões de risco.
+- Títulos e descrições dos relatos ficam visíveis no mapa, para que uma vítima possa reconhecer situações parecidas e ajudar outra.
+- A plataforma tem **botões de busca de ajuda** de acesso rápido.
+- A localização é **aproximada por padrão** — compartilhar a localização exata é uma escolha de quem denuncia.
+
+**Do lado da tecnologia e da segurança:**
+
+- Arquitetura em três camadas: interface, processamento e comunicação, e armazenamento de dados.
+- Segurança no banco de dados com **RLS (Row Level Security)**, para controlar quem acessa cada informação.
+- Cuidados com privacidade e proteção dos dados sensíveis dos relatos desde a concepção do projeto.
+
+**Tecnologias:** React, Vite, Supabase, PostgreSQL e Vercel.
+
+> Um projeto que junta o que eu mais valorizo: investigação, dados, segurança da informação e impacto social real.
+
+---
 
 ### 🔎 [Estudos de caso: investigação e causa raiz](https://gragra02.github.io/)
 
